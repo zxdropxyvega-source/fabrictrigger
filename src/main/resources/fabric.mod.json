@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "fabric",
   "version": "1.0.0",
-  "name": "Fabric Trigger",
+  "name": "Fabric ",
   "description": "",
   "environment": "client",
   "entrypoints": { "client": ["com.example.fabric"] },
