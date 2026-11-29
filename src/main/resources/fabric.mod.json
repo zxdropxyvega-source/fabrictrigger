@@ -1,11 +1,8 @@
 {
   "schemaVersion": 1,
-  "id": " CPS ",
+  "id": "fabrictrigger",
   "version": "1.0.0",
-  "name": " CPS ",
-  "description": " CPS ",
-  "environment": "client",
-  "entrypoints": { "client": ["com.example.TriggerMod"] },
-  "mixins": ["fabrictrigger.mixins.json"],
-  "depends": { "fabricloader": ">=0.14.19", "minecraft": "1.19.2", "fabric-api": "*" }
+  "name": "CPS",
+  "description": " CPS .",
+  "environment": "client"
 }
