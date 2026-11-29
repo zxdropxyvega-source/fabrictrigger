@@ -1,0 +1,6 @@
+1) Crea cuenta en github.com (gratis) y un repositorio nuevo.
+2) "Add file" > "Upload files": sube TODO el contenido de esta carpeta (incluida la carpeta .github).
+3) Pestaña "Actions" > espera el check verde (2-4 min).
+4) Entra al run > abajo en "Artifacts" descarga fabrictrigger-jar.
+5) Descomprime el zip: dentro está fabrictrigger-1.0.0.jar. Ponlo en .minecraft/mods con Fabric API 1.19.4.
+Mantén C apuntando a un mob/jugador = 4 CPS.
