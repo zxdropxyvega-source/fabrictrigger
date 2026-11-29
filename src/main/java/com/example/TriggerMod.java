@@ -19,7 +19,7 @@ public class TriggerMod implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         triggerKey = KeyBindingHelper.registerKeyBinding(new KeyBinding(
-                "key.fabrictrigger.trigger", InputUtil.Type.KEYSYM, GLFW.GLFW_KEY_C, "category.fabrictrigger"));
+                "key.cps.t", InputUtil.Type.KEYSYM, GLFW.GLFW_KEY_C, "category.CPS"));
 
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             if (client.player == null || client.world == null) return;
