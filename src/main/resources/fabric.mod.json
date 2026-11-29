@@ -3,7 +3,7 @@
   "id": "fabrictrigger",
   "version": "1.0.0",
   "name": "Fabric Trigger",
-  "description": "Toggle con C: click simulado a 4 CPS",
+  "description": "",
   "environment": "client",
   "entrypoints": { "client": ["com.example.TriggerMod"] },
   "mixins": ["fabrictrigger.mixins.json"],
