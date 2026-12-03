@@ -7,5 +7,5 @@
   "environment": "client",
   "entrypoints": { "client": ["com.example.TriggerMod"] },
   "mixins": ["fabrictrigger.mixins.json"],
-  "depends": { "fabricloader": ">=0.14.19", "minecraft": "1.19.2", "fabric-api": "*" }
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "fabric-api": "*" }
 }
